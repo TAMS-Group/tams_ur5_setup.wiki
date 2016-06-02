@@ -10,7 +10,7 @@ So the conversion step by step:
 5. link to remove the cab!
 6. In the next step we drilled a hole in the middle of the cap, due to the hole in the board this is possible. The hole we drilled has a diameter of 3mm.
 7. Now we need to build a cable that branches the power supply from the arm to supply the board and the new connection we lay to the outside. The power cable were connected to the board, so we attach a new connection in between and add a Y-branch to this connection. We use the new power cable for the connection outside the hand.
-8. At this point we did the [measurements](# Measurements)
+8. At this point we did the [measurements](#measurements)
 9. The connection for the outside have to pull through the hole of the cab, the other connections stay inside the cab.
 10. Connect the power cable and the data cable to the board inside the cab and reinstall the cab to the arm.
 11. Reinstall the adapter and the force torque sensor, both are hollow. In this free space the cable for the outside connection lays. The adapter between the ft sensor and the gripper has a small hole on the side, here you should bring the cable to the outside.
