@@ -1,4 +1,19 @@
 ## Conversion
+To install the power supply it is necessary to take all tools of the UR5-Robot arm, then take of the last part of the robot. In this part is a board which controls the tool output, the board has a small hole in the middle with a diameter of about a centimetre. Here we drill a hole to lay power supply cable through it. We branch this cable from the power supply from the inside of the robot. After the reinstallation of the tools the cable can be lay out through a hole between the gripper and the force torque sensor. This is possible because the force torque sensor is hollow in the middle.
+
+So the conversion step by step:
+
+1. Remove the data and power supply cables from the gripper and the force torque sensor.
+2. Loosen the six screws at the side under the gripper and take off the gripper. ATTENTION! These are inch screws.
+3. Take of the force torque sensor, to this loosen the four screws on the sensor.
+4. Remove the adapter under the ft sensor, also with four screws.
+5. link to remove the cab!
+6. In the next step we drilled a hole in the middle of the cap, due to the hole in the board this is possible. The hole we drilled has a diameter of 3mm.
+7. Now we need to build a cable that branches the power supply from the arm to supply the board and the new connection we lay to the outside. The power cable were connected to the board, so we attach a new connection in between and add a Y-branch to this connection. We use the new power cable for the connection outside the hand.
+8. The connection for the outside have to pull through the hole of the cab, the other connections stay inside the cab.
+9. Connect the power cable and the data cable to the board inside the cab and reinstall the cab to the arm.
+10. Reinstall the adapter and the force torque sensor, both are hollow. In this free space the cable for the outside connection lays. The adapter between the ft sensor and the gripper has a small hole on the side, here you should bring the cable to the outside.
+10. Mount the gripper and connect the data and power cables.
 
 ## Measurements
 
