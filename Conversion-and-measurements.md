@@ -7,7 +7,7 @@ So the conversion step by step:
 2. Loosen the six screws at the side under the gripper and take off the gripper. ATTENTION! These are inch screws.
 3. Take of the force torque sensor, to this loosen the four screws on the sensor.
 4. Remove the adapter under the ft sensor, also with four screws.
-5. To Remove the tool flange you have to black flexible ring and push the grey ring back. Loosen the 8 screws under the removed coverage. Twist the flange and pull it away from wrist 3. Now disconnect the two cables. For a more detailed description take a look in the [UR5 service manual](https://s3-eu-west-1.amazonaws.com/ur-support-site/15737/ServiceManual_UR5_en_3.1.2.pdf).
+5. To take of the tool flange you have to remove the black flexible ring and push the grey ring back. Loosen the 8 screws under the removed coverage. Twist the flange and pull it away from wrist 3. Now disconnect the two cables. For a more detailed description take a look in the [UR5 service manual](https://s3-eu-west-1.amazonaws.com/ur-support-site/15737/ServiceManual_UR5_en_3.1.2.pdf).
 6. In the next step we drilled a hole in the middle of the cap, due to the hole in the board this is possible. The hole we drilled has a diameter of 3mm.
 7. Now we need to build a cable that branches the power supply from the arm to supply the board and the new connection we lay to the outside. The power cable were connected to the board, so we attach a new connection in between and add a Y-branch to this connection. We use the new power cable for the connection outside the hand.
 8. At this point we did the [measurements](#measurements)
@@ -37,4 +37,4 @@ Now we reduce the resistance to check if there is a fuse which prohibits a curre
 
 [[/images/2016-05-31 15.56.46.png|alt=measuring setup|align=left]]
 
-With this result we assume that we can connect a DC/DC converter to get 24V and reach the wanted 2A. With our measurements we must go up to 4A at 24V without any problems.
+With this result we assume that we can connect a DC/DC converter to get 24V and reach the wanted 2A. With our measurements we must go up to 3A (or probably more) at 24V without any problems.
