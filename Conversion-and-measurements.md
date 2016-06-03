@@ -16,6 +16,10 @@ So the conversion step by step:
 11. Reinstall the adapter and the force torque sensor, both are hollow. In this free space the cable for the outside connection lays. The adapter between the ft sensor and the gripper has a small hole on the side, here you should bring the cable to the outside.
 12. Mount the gripper and connect the data and power cables.
 
+[[/images/2016-06-03 10:34:42.png|alt=tool flange board|align=left]]
+
+source: https://s3-eu-west-1.amazonaws.com/ur-support-site/15737/ServiceManual_UR5_en_3.1.2.pdf
+
 ## Measurements
 
 The following picture shows the measuring setup.
